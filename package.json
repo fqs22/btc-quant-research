@@ -1,0 +1,27 @@
+{
+  "name": "btc-quant-research",
+  "version": "1.0.0",
+  "description": "BTC 趋势跟踪策略研究 (2014-2026)：26 个回测脚本，约 60 个策略变体的系统性检验",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "verify": "node backtest/btc_verified_strategies.mjs",
+    "windows": "node backtest/btc_window_check.mjs",
+    "vs-hold": "node backtest/btc_vs_hold.mjs",
+    "variants": "node backtest/btc_ls_lev_stack.mjs",
+    "regime": "node backtest/btc_regime.mjs",
+    "funding": "node backtest/btc_funding_carry.mjs",
+    "stoploss": "node backtest/btc_stoploss_true.mjs"
+  },
+  "keywords": [
+    "quant",
+    "bitcoin",
+    "trend-following",
+    "backtest",
+    "volatility-targeting"
+  ],
+  "license": "MIT",
+  "private": true
+}
