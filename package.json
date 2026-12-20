@@ -13,7 +13,8 @@
     "variants": "node backtest/btc_ls_lev_stack.mjs",
     "regime": "node backtest/btc_regime.mjs",
     "funding": "node backtest/btc_funding_carry.mjs",
-    "stoploss": "node backtest/btc_stoploss_true.mjs"
+    "stoploss": "node backtest/btc_stoploss_true.mjs",
+    "lottery": "node backtest/option_lottery_sim.mjs"
   },
   "keywords": [
     "quant",
