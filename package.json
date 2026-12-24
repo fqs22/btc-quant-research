@@ -14,7 +14,8 @@
     "regime": "node backtest/btc_regime.mjs",
     "funding": "node backtest/btc_funding_carry.mjs",
     "stoploss": "node backtest/btc_stoploss_true.mjs",
-    "lottery": "node backtest/option_lottery_sim.mjs"
+    "lottery": "node backtest/option_lottery_sim.mjs",
+    "100x": "node backtest/btc_100x_stoploss_sim.mjs"
   },
   "keywords": [
     "quant",
